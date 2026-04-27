@@ -1,0 +1,13 @@
+{
+  "name": "xauusd-expansion-continuation-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XAUUSD expansion continuation scanner with Netlify scheduled functions, Supabase state, and runtime settings.",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "luxon": "^3.5.0"
+  }
+}
